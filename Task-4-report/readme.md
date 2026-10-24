@@ -12,7 +12,7 @@ AtliQ provided the underlying Power BI dashboard, tracking Wavecon Telecom's per
 
 - `Wavecon_5G_Impact_Dashboard.pbix` -- the dashboard, data and measures provided by AtliQ, visuals restyled by me
 - `Wavecon_Telecom_5G_Analysis.pdf` -- the presentation deck I built from the dashboard's insights
-- Video presentation -- [Video-presentation](https://www.linkedin.com/posts/vishnu-ram-sachin-d-_codebasicsvirtualinternship-creativepresentation-ugcPost-7496354092160589824-OE3t/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD-YjK4B1ekkuKaP0cSvVwYi6kAAiCTAQhY)
+
 
 ## Key findings
 
@@ -46,6 +46,15 @@ Wavecon isn't losing money because customers are spending less. It's losing mone
 - PowerPoint (CANVA)
 - DaVinci Resolve (video presentation)
 
+
+- Video presentation -- [Video-presentation](https://www.linkedin.com/posts/vishnu-ram-sachin-d-_codebasicsvirtualinternship-creativepresentation-ugcPost-7496354092160589824-OE3t/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD-YjK4B1ekkuKaP0cSvVwYi6kAAiCTAQhY)
+
+- Live dashboard - [Power-BI-Service](https://app.powerbi.com/view?r=eyJrIjoiZGRlMTliNzAtYWE1My00ZjJkLWJmNTEtMTU3NWUyZGM2OWMyIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
+
 ## Context
 
 This is Task 4 of Week 2 in the AtliQ Technologies Virtual Internship, run through the Codebasics bootcamp. See the main repo README for the full internship overview and the other weekly tasks.
+
+## Last updated on October 24, 2026
+
+- Attached the live dashboard link of the Wavecon project.
