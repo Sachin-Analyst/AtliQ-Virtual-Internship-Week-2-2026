@@ -27,12 +27,6 @@ AtliQ provided the underlying Power BI dashboard, tracking Wavecon Telecom's per
 
 Wavecon isn't losing money because customers are spending less. It's losing money because fewer customers are sticking around, even though the ones who stay are paying more. The plans that offer more data per day are the ones holding up, and the low-data plans are bleeding customers fast.
 
-## Recommendations
-
-1. Scale up P1, it's the one plan actually growing post-5G
-2. Rework the plan lineup, retire P7 and build more plans around the higher-data formats already being tested (P11, P12, P13)
-3. Focus on customer retention, especially in the cities and plans losing the most users
-
 ## My part in this task
 
 - Derived all the insights above from the provided dashboard
@@ -46,6 +40,19 @@ Wavecon isn't losing money because customers are spending less. It's losing mone
 - PowerPoint (CANVA)
 - DaVinci Resolve (video presentation)
 
+##  Recommendations
+
+**What the data showed**
+- WaveCon is the only competitor that lost market share after 5G (−1.35 pts, 20.23% → 18.88%).
+- Plan P7 lost 73% of its revenue after 5G, the steepest decline of any plan.
+- Plans P8, P9 and P10 were retired exactly as 5G launched.
+
+**What to do next**
+1. **Retire P7.** It lost the most revenue after 5G.
+2. **Scale the winning plan.**
+3. **Rework the plan portfolio.**
+4. **Strengthen customer retention** to win back lost market share.
+
 
 - Video presentation -- [Video-presentation](https://www.linkedin.com/posts/vishnu-ram-sachin-d-_codebasicsvirtualinternship-creativepresentation-ugcPost-7496354092160589824-OE3t/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD-YjK4B1ekkuKaP0cSvVwYi6kAAiCTAQhY)
 
@@ -55,6 +62,6 @@ Wavecon isn't losing money because customers are spending less. It's losing mone
 
 This is Task 4 of Week 2 in the AtliQ Technologies Virtual Internship, run through the Codebasics bootcamp. See the main repo README for the full internship overview and the other weekly tasks.
 
-## Last updated on October 24, 2026
+## Last updated on December 7, 2026
 
-- Attached the live dashboard link of the Wavecon project.
+- Attached the recommendation and what to do next in clear.
